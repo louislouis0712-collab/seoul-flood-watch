@@ -55,7 +55,7 @@ col1.metric("예상 강수량", f"{rain_amount} mm")
 col2.metric("불투수면적률", f"{info['impervious']} %")
 col3.metric("평균 고도", f"{info['elevation']} m")
 
-if risk_score >= 75:
+if risk_score >= 68:
     st.error(f"🚨 최종 위험도 점수: {risk_score}점 [매우 위험]")
 elif risk_score >= 55:
     st.warning(f"⚠️ 최종 위험도 점수: {risk_score}점 [위험]")
